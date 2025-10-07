@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-FORM</title>
+</head>
+<style>
+    body {
+        background-color: rgb(150, 194, 235);
+    }
+
+    fieldset {
+        background-color: white;
+        width: 80%;
+        margin: auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 50px rgba(74, 125, 156, 0.1);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        overflow: hidden;
+        font-style: bold;
+    }
+
+    label {
+        display: inline-block;
+        width: 100px;
+        margin-bottom: 10px;
+        
+       
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="file"],
+    select {
+        width: calc(100% - 160px);
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        font-style: bold;
+        
+    }
+
+    button {
+        padding: 10px 15px;
+        background-color: brown;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    button:hover {
+        background-color: black;
+        color: white;
+    }
+</style>
+<body>
+    
+        <h1 style="text-align: center; background-color: brown; color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">User Information Form</h1>
+        <fieldset>
+            <legend>Signup Form</legend>
+            <label for="username">User Name:</label>
+            <input type="text" id="username" name="username" required="required" placeholder="Enter Your Name"><br><br>
+
+            <label for="email">User Email:</label>
+            <input type="email" id="email" name="email" required="required" placeholder="Enter Your Email"><br><br>
+
+            <label for="password">User Password:</label>
+            <input type="password" id="password" name="password" required="required" placeholder="Enter Your Password"><br><br>
+
+            <label for="usernumber">User Number:</label>
+            <input type="text" id="usernumber" name="usernumber" required="required" placeholder="Enter Your Number"><br><br>
+            <label for="country">User Country:</label>
+            <select>
+                <option value="pakistan">Pakistan</option>
+                <option value="india">India</option>
+                <option value="bangladesh">Bangladesh</option>
+                <option value="srilanka">Sri Lanka</option>
+                <option value="nepal">Nepal</option>
+                <option value="bhutan">Bhutan</option>
+                <option value="maldives">Maldives</option>
+                <option value="afghanistan">Afghanistan</option>
+                <option value="china">China</option>
+                <option value="japan">Japan</option>
+                <option value="korea">Korea</option>
+                <option value="russia">Russia</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="canada">Canada</option>
+                <option value="australia">Australia</option>
+                <option value="newzealand">New Zealand</option>
+            </select>
+            <br><br>
+
+            <label for="userfile">User File:</label>
+            <input type="file" id="userfile" name="userfile" required="required"><br><br>
+
+            <label for="gender">User Gender:</label>
+            <input type="radio" name="gender" value="male" required="required">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" required="required">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" required="required">
+            <label for="other">Other</label>
+            
+            <br><br>
+
+            <label for="checkbox"> User Interest:</label>
+            <input type="checkbox" id="checkbox" name="interest" value="coding">
+            <label for="checkbox">Coding</label>
+            <input type="checkbox" id="checkbox" name="interest" value="music">
+            <label for="checkbox">Music</label>
+            <input type="checkbox" id="checkbox" name="interest" value="sports">
+            <label for="checkbox">Sports</label>
+            <br><br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+   
+
+</body>
+</html>
